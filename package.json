@@ -1,0 +1,28 @@
+{
+    "name": "web-board",
+    "version": "1.0.0",
+    "description": "",
+    "license": "MIT",
+    "author": "Nícolas Guedes",
+    "type": "module",
+    "main": "server.ts",
+    "scripts": {
+        "build": "tsc",
+        "start": "node dist/server.js",
+        "dev": "nodemon --watch  src --ext ts --exec \"cls && node --no-warnings --loader ts-node/esm src/server.ts\""
+    },
+    "devDependencies": {
+        "@types/express": "^5.0.5",
+        "@types/node": "^24.10.1",
+        "nodemon": "^3.1.11",
+        "ts-node": "^10.9.2",
+        "tslib": "^2.8.1",
+        "typescript": "^5.9.3"
+    },
+    "dependencies": {
+        "dotenv": "^17.2.3",
+        "express": "^5.1.0",
+        "sqlite3": "^5.1.7",
+        "winston": "^3.18.3"
+    }
+}
